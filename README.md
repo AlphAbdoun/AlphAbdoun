@@ -1,4 +1,4 @@
-# Ahcene Rayan Abdoun
+# ABDOUN Ahcene Rayan
 
 AI engineer at SONATRACH (TRC headquarters, Algiers). I build language interfaces to enterprise data, computer vision models, and the apps I use with my own family and for my chess.
 
