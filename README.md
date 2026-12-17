@@ -1,34 +1,21 @@
-# 👋 Hey there, I’m ABDOUN Ahcene Rayan
+# Ahcene Rayan Abdoun
 
-🎓 I’m an AI engineering student at ENSIA Algiers (https://ensia.edu.dz), exploring the exciting world of artificial intelligence and its real-world applications.
+AI engineer at SONATRACH (TRC headquarters, Algiers). I build language interfaces to enterprise data, computer vision models, and the apps I use with my own family and for my chess.
 
-Right now, I’m diving deep into topics like:
+Portfolio: https://alphabdoun.github.io
 
-- 🤖 Machine Learning & Deep Learning  
-- 🧠 Natural Language Processing (I love working with language models)  
-- 👁️ Computer Vision (turning pixels into insights)  
-- 💻 Building useful tools with Python, C++, and sometimes JavaScript
+## Selected work
 
-I’m always learning, building, and experimenting — whether it’s a class project, a side idea, or just trying to solve a problem I care about.
+- **Cube Assistant**: French questions to MDX over SSAS cubes, with a fine-tuned XLM-RoBERTa NER (0.961 macro-F1) and calibrated entity linking.
+- **[Étude](https://github.com/AlphAbdoun/etude-chess)**: unlimited chess.com game review on your own PC with Stockfish 19.
+- **Hamma Trees**: tree species recognition from video, distilled into a 3.42M-parameter model.
+- **[Multi-factor auth](https://github.com/AlphAbdoun/Multi_Factor_Auth)**: password and TOTP sign-in with lockout and an audit log.
 
----
+## Tools
 
-## 🛠️ What I use
+Python, PyTorch, Hugging Face Transformers, FastAPI, Flask, vLLM, Ollama, FAISS, LightGBM, SQL and MDX, Node.js, Electron, Flutter, Kotlin.
 
-- **Languages**: Python, Java, C, C++, JavaScript/TypeScript, R
-- **ML/DL**: PyTorch, TensorFlow, scikit-learn  
-- **NLP & CV**: HuggingFace, OpenCV  
-- **Dev Tools**: Git, VSCode, Jupyter, Docker  
-- **Web Stuff**: React, FastAPI, Firebase
+## Contact
 
----
-
-## 📫 Let’s connect!
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/ahcene-rayan-abdoun-b18657263/)  
-- 📬 Email: ahcene.abdoun@ensia.edu.dz  
-
----
-
-Thanks for stopping by!  
-*— Curious mind, code lover, always up for a challenge.*
+- [LinkedIn](https://www.linkedin.com/in/ahcene-rayan-abdoun-b18657263/)
+- ahcene.abdoun@ensia.edu.dz
